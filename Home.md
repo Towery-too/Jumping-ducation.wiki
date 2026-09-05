@@ -1,2 +1,4 @@
-# **Welcome to the Jumping-ducation wiki!**
-this is a wiki page for my game but the game is still in beta.
+# **Welcome to the Jumpin' ducation wiki!**
+all in one wiki for my game
+## Beta wiki:
+0.0b = chromeOS update just chrome os and android devices only downloadable (releases maybe delayed)
